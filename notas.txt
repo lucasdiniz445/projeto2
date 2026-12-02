@@ -1,6 +1,5 @@
 Linha 1
-<<<<<<< HEAD
+linha 2 - Corrigida Manualmente
 linha 2 - Branch Funcionalidade1
-linha 2 - Branch Funcionalidade2
 linha 3 - Branch Funcionalidade2 # Corrigida após conflito de merge
 
